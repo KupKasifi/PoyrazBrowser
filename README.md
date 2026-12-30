@@ -1,5 +1,7 @@
-# Poyraz Browser
+# Pruva Browser
 
-Atacan Labs yapımı, yan menülü Windows tarayıcısı. Eski adı **Atacan Browser** idi.
+Atacan Labs yapımı, yan menülü Windows tarayıcısı. Eski adı **Poyraz Browser** idi.
 
-**[İndir: PoyrazBrowserInstaller.exe](https://github.com/KupKasifi/PoyrazBrowser/releases/latest/download/PoyrazBrowserInstaller.exe)** (Windows 64 bit)
+**[Kurulum dosyasını indir](https://github.com/KupKasifi/PruvaBrowser/releases/latest)** (Windows 64 bit)
+
+**[Microsoft Store'dan kur](https://apps.microsoft.com/detail/9NZKFFLH11FQ)**

@@ -1,8 +1,8 @@
-# Poyraz Browser Gizlilik Politikası
+# Pruva Browser Gizlilik Politikası
 
-Son güncelleme: 27 Aralık 2026 · Yayımcı: Atacan Labs
+Son güncelleme: 30 Aralık 2026 · Yayımcı: Atacan Labs · Eski adı: Poyraz Browser
 
-**Kısaca:** Poyraz Browser'ın kendi sunucusu yoktur. Atacan Labs geçmişini, yer imlerini ya da başka bir kişisel verini toplamaz, almaz ve satmaz. Uygulama reklam göstermez.
+**Kısaca:** Pruva Browser'ın kendi sunucusu yoktur. Atacan Labs geçmişini, yer imlerini ya da başka bir kişisel verini toplamaz, almaz ve satmaz. Uygulama reklam göstermez.
 
 ## Bilgisayarında saklananlar
 Şunlar yalnızca senin bilgisayarında, Windows kullanıcı hesabının uygulama verileri klasöründe durur:
@@ -34,4 +34,4 @@ Konum, kamera, mikrofon, ekran paylaşımı ve pano okuma için site istediğind
 - Maliyet projelerini kendi sayfasından silebilirsin.
 
 ## Değişiklikler ve iletişim
-Politika değişirse bu sayfa güncellenir. Soruların için: https://github.com/KupKasifi/PoyrazBrowser/issues (bu sayfa herkese açıktır, kişisel bilgi yazma).
+Politika değişirse bu sayfa güncellenir. Soruların için: https://github.com/KupKasifi/PruvaBrowser/issues (bu sayfa herkese açıktır, kişisel bilgi yazma).
